@@ -1,0 +1,24 @@
+[package]
+name = "fsrescue"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Viktor Hartunh"]
+description = "Read-only FAT12/16/32, exFAT and NTFS parsing for data recovery: tolerates unreadable sectors, lists and recovers deleted files, resolves NTFS runlists and LZNT1 compression"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/RiasJ1Dar/fsrescue"
+documentation = "https://docs.rs/fsrescue"
+readme = "README.en.md"
+keywords = ["ntfs", "fat32", "exfat", "data-recovery", "forensics"]
+categories = ["filesystem", "parser-implementations"]
+exclude = ["/.github"]
+
+[features]
+default = []
+# Signature carving (JPEG, PNG, PDF, ZIP, ...) for when no file system metadata survived.
+carve = []
+
+[dependencies]
+
+[package.metadata.docs.rs]
+all-features = true
